@@ -1,0 +1,8 @@
+# Build settings of app.smsforall.org on Netlify. REACT_APP_API_URL is set in the Netlify
+# site settings, not in this file.
+[build]
+  command = "yarn build"
+  publish = "build"
+
+[build.environment]
+  NODE_VERSION = "22"
