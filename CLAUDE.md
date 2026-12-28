@@ -23,3 +23,11 @@ same session:
 | Session storage | `src/app/services/jwtService/jwtService.js` | `localStorage.authorizationToken`, `localStorage.authorizationClient` |
 | New message form | `src/app/main/messages/NewTextMessage.js` | `/sms-notifications/new`, `input[name="sms_number"]`, `textarea[name="sms_content"]`, the submit button with `aria-label="Send"` |
 | Sent list | `src/app/main/messages/messageRoutesConfig.js` | `/sms-notifications/list/out`, rows with the text `Content:` |
+
+## Services and where they are configured
+
+The domain, the DNS records, the hosting, the email (Postmark for sending, the mailboxes of
+`smsforall.org`) and every other external service are listed with their links in
+`~/projects/personal/personal-docs/smsforall-rails-api/services.md` (private repo
+`heridev/personal-docs`). Read it before answering "where do I configure X", and update it when
+a service or a record changes.
