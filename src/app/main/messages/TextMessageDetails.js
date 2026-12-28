@@ -9,7 +9,7 @@ import { useSelector } from 'react-redux';
 import { withRouter } from 'react-router-dom';
 // import * as Actions from '../store/actions/index';
 
-const TextMessageDetails = (props) => {
+const TextMessageDetails = props => {
   const mail = useSelector(({ mailApp }) => mailApp.mail);
   const [showDetails, setShowDetails] = useState(false);
 
@@ -101,11 +101,7 @@ const TextMessageDetails = (props) => {
               <div className="flex flex-wrap -mx-8">
                 {mail.attachments.map(attachment => (
                   <div className="w-192 px-8 pb-16" key={attachment.fileName}>
-                    <img
-                      className="w-full rounded-4"
-                      src={attachment.preview}
-                      alt={attachment.fileName}
-                    />
+                    <img className="w-full rounded-4" src={attachment.preview} alt={attachment.fileName} />
                     <div className="flex flex-col">
                       <Typography
                         color="primary"
@@ -132,6 +128,6 @@ const TextMessageDetails = (props) => {
       </FuseAnimate>
     </div>
   );
-}
+};
 
 export default withRouter(TextMessageDetails);

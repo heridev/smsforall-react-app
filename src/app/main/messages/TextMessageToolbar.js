@@ -8,7 +8,7 @@ import { withRouter, useParams } from 'react-router-dom';
 
 const pathToRegexp = require('path-to-regexp');
 
-const TextMessageToolbar = (props) => {
+const TextMessageToolbar = props => {
   const mail = useSelector(({ mailApp }) => mailApp.mail);
   const theme = useTheme();
   const toPath = pathToRegexp.compile(props.match.path);
@@ -29,18 +29,18 @@ const TextMessageToolbar = (props) => {
 
       <div className="flex items-center justify-start" aria-label="Toggle star">
         <FuseAnimate animation="transition.expandIn" delay={100}>
-          <IconButton onClick={() => console.log("clicking here..")}>
+          <IconButton onClick={() => console.log('clicking here..')}>
             {mail.starred ? <Icon>star</Icon> : <Icon>star_border</Icon>}
           </IconButton>
         </FuseAnimate>
         <FuseAnimate animation="transition.expandIn" delay={100}>
-          <IconButton onClick={() => console.log("clicking here..")}>
+          <IconButton onClick={() => console.log('clicking here..')}>
             {mail.important ? <Icon>label</Icon> : <Icon>label_outline</Icon>}
           </IconButton>
         </FuseAnimate>
       </div>
     </div>
   );
-}
+};
 
 export default withRouter(TextMessageToolbar);

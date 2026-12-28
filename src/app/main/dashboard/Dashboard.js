@@ -44,8 +44,7 @@ const Dashboard = props => {
           </Typography>
         </FuseAnimate>
 
-        <div>
-        </div>
+        <div />
       </div>
     </div>
   );

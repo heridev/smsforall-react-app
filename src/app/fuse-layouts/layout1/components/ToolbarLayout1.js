@@ -10,58 +10,58 @@ import { useSelector } from 'react-redux';
 import LanguageSwitcher from '../../shared-components/LanguageSwitcher';
 
 const useStyles = makeStyles(theme => ({
-	separator: {
-		width: 1,
-		height: 64,
-		backgroundColor: theme.palette.divider
-	}
+  separator: {
+    width: 1,
+    height: 64,
+    backgroundColor: theme.palette.divider
+  }
 }));
 
 function ToolbarLayout1(props) {
-	const config = useSelector(({ fuse }) => fuse.settings.current.layout.config);
-	const toolbarTheme = useSelector(({ fuse }) => fuse.settings.toolbarTheme);
+  const config = useSelector(({ fuse }) => fuse.settings.current.layout.config);
+  const toolbarTheme = useSelector(({ fuse }) => fuse.settings.toolbarTheme);
 
-	const classes = useStyles(props);
+  const classes = useStyles(props);
 
-	return (
-		<ThemeProvider theme={toolbarTheme}>
-			<AppBar
-				id="fuse-toolbar"
-				className="flex relative z-10"
-				color="default"
-				style={{ backgroundColor: toolbarTheme.palette.background.default }}
-			>
-				<Toolbar className="p-0">
-					{config.navbar.display && config.navbar.position === 'left' && (
-						<Hidden lgUp>
-							<NavbarMobileToggleButton className="w-64 h-64 p-0" />
-							<div className={classes.separator} />
-						</Hidden>
-					)}
+  return (
+    <ThemeProvider theme={toolbarTheme}>
+      <AppBar
+        id="fuse-toolbar"
+        className="flex relative z-10"
+        color="default"
+        style={{ backgroundColor: toolbarTheme.palette.background.default }}
+      >
+        <Toolbar className="p-0">
+          {config.navbar.display && config.navbar.position === 'left' && (
+            <Hidden lgUp>
+              <NavbarMobileToggleButton className="w-64 h-64 p-0" />
+              <div className={classes.separator} />
+            </Hidden>
+          )}
 
-					<div className="flex flex-1 justify-end">
-						<UserMenu />
+          <div className="flex flex-1 justify-end">
+            <UserMenu />
 
-						<div className={classes.separator} />
+            <div className={classes.separator} />
 
-						<FuseSearch />
+            <FuseSearch />
 
-						<div className={classes.separator} />
+            <div className={classes.separator} />
 
-						<LanguageSwitcher />
+            <LanguageSwitcher />
 
-						<div className={classes.separator} />
-					</div>
+            <div className={classes.separator} />
+          </div>
 
-					{config.navbar.display && config.navbar.position === 'right' && (
-						<Hidden lgUp>
-							<NavbarMobileToggleButton />
-						</Hidden>
-					)}
-				</Toolbar>
-			</AppBar>
-		</ThemeProvider>
-	);
+          {config.navbar.display && config.navbar.position === 'right' && (
+            <Hidden lgUp>
+              <NavbarMobileToggleButton />
+            </Hidden>
+          )}
+        </Toolbar>
+      </AppBar>
+    </ThemeProvider>
+  );
 }
 
 export default React.memo(ToolbarLayout1);

@@ -28,7 +28,7 @@ const TextMessageHeader = props => {
 
   useEffect(
     () => {
-      if(firstLoad) {
+      if (firstLoad) {
         setFirstLoading(false);
       } else {
         debounceSearch.current(searchTerm);

@@ -20,7 +20,8 @@ const AuthorizationKeys = () => {
     <div className={classes.root}>
       <h1 className="py-16">Your authorization Keys</h1>
       <p>
-        <b>smsparatodos.com</b> expects two authorization keys to be included as a headers in all API requests to the server
+        <b>smsparatodos.com</b> expects two authorization keys to be included as a headers in all API requests to the
+        server
       </p>
       <Typography className="my-16" component="div">
         <ol>

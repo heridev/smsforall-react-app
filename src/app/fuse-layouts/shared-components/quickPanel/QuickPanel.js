@@ -9,29 +9,29 @@ import * as Actions from './store/actions/index';
 import reducer from './store/reducers';
 
 const useStyles = makeStyles(theme => ({
-	root: {
-		width: 280
-	}
+  root: {
+    width: 280
+  }
 }));
 
 function QuickPanel(props) {
-	const dispatch = useDispatch();
-	const state = useSelector(({ quickPanel }) => quickPanel.state);
+  const dispatch = useDispatch();
+  const state = useSelector(({ quickPanel }) => quickPanel.state);
 
-	const classes = useStyles();
+  const classes = useStyles();
 
-	return (
-		<Drawer
-			classes={{ paper: classes.root }}
-			open={state}
-			anchor="right"
-			onClose={ev => dispatch(Actions.toggleQuickPanel())}
-		>
-			<FuseScrollbars>
-				<Typography>Próximamente</Typography>
-			</FuseScrollbars>
-		</Drawer>
-	);
+  return (
+    <Drawer
+      classes={{ paper: classes.root }}
+      open={state}
+      anchor="right"
+      onClose={ev => dispatch(Actions.toggleQuickPanel())}
+    >
+      <FuseScrollbars>
+        <Typography>Próximamente</Typography>
+      </FuseScrollbars>
+    </Drawer>
+  );
 }
 
 export default withReducer('quickPanel', reducer)(React.memo(QuickPanel));

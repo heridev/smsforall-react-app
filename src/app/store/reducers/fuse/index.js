@@ -8,13 +8,13 @@ import settings from './settings.reducer';
 import site from './site.reducer';
 
 const fuseReducers = combineReducers({
-	navigation,
-	settings,
-	navbar,
-	message,
-	dialog,
-	routes,
-	site
+  navigation,
+  settings,
+  navbar,
+  message,
+  dialog,
+  routes,
+  site
 });
 
 export default fuseReducers;

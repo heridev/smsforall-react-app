@@ -23,7 +23,7 @@ class AxiosRequesterService extends FuseUtils.EventEmitter {
             this.removeLocaStorageSession();
           }
           // Note: this will trigger the catch function on the promise
-          throw(err.response);
+          throw err.response;
         });
       }
     );

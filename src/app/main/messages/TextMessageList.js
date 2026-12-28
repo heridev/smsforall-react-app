@@ -10,19 +10,19 @@ import { useTranslation } from 'react-i18next';
 import { useDispatch, useSelector } from 'react-redux';
 import { withRouter } from 'react-router-dom';
 // import * as Actions from '../store/actions';
-import TextMessageListItem from './TextMessageListItem';
 import { showLoadingSpinner } from 'app/store/actions/fuse/site.actions';
-import { getTextMessagesCollection, setTextMessageSearchParams } from './text_messages.actions';
 import Pagination from '@material-ui/lab/Pagination';
+import TextMessageListItem from './TextMessageListItem';
+import { getTextMessagesCollection, setTextMessageSearchParams } from './text_messages.actions';
 
-const useStyles = makeStyles((theme) => ({
+const useStyles = makeStyles(theme => ({
   pagination: {
     marginTop: theme.spacing(2),
-    marginBottom: theme.spacing(2),
-  },
+    marginBottom: theme.spacing(2)
+  }
 }));
 
-const TextMessageList = (props) => {
+const TextMessageList = props => {
   const dispatch = useDispatch();
   const { t } = useTranslation('textMessagesAppTranslations');
   const classes = useStyles(props);
@@ -53,9 +53,9 @@ const TextMessageList = (props) => {
 
   const renderTextMessages = textMessages => {
     return textMessages.map(textMessage => {
-      return <TextMessageListItem textMessage={textMessage} key={textMessage.id} />
+      return <TextMessageListItem textMessage={textMessage} key={textMessage.id} />;
     });
-  }
+  };
 
   if (filteredData.length === 0) {
     return (
@@ -80,11 +80,7 @@ const TextMessageList = (props) => {
   return (
     <List className="p-0">
       <div className={classes.pagination}>
-        <Pagination
-          page={currentPage}
-          count={totPages}
-          onChange={onChange}
-          color="secondary" />
+        <Pagination page={currentPage} count={totPages} onChange={onChange} color="secondary" />
       </div>
       <FuseAnimateGroup
         enter={{
@@ -94,14 +90,10 @@ const TextMessageList = (props) => {
         {renderTextMessages(filteredData)}
       </FuseAnimateGroup>
       <div className={classes.pagination}>
-        <Pagination
-          page={currentPage}
-          count={totPages}
-          onChange={onChange}
-          color="secondary" />
+        <Pagination page={currentPage} count={totPages} onChange={onChange} color="secondary" />
       </div>
     </List>
   );
-}
+};
 
 export default withRouter(TextMessageList);

@@ -16,8 +16,8 @@ import { makeStyles, useTheme } from '@material-ui/core/styles';
 import { useDispatch, useSelector, connect } from 'react-redux';
 import { getSmsMobileHubCollection } from 'app/main/mobile_hubs/mobile_hubs.actions';
 import FuseLoading from '@fuse/core/FuseLoading';
-import { createTextMessage } from './text_messages.actions';
 import { useTranslation } from 'react-i18next';
+import { createTextMessage } from './text_messages.actions';
 
 const useStyles = makeStyles(theme => ({
   layoutRoot: {
@@ -65,7 +65,7 @@ const NewTextMessage = props => {
 
   const isFormValid = () => {
     const phoneRegex = /[0-9]{7,11}/;
-    const validHubUid = form.mobile_hub_uuid || (mobileHubCollection.length > 0);
+    const validHubUid = form.mobile_hub_uuid || mobileHubCollection.length > 0;
     return (
       form.sms_content.length > 0 &&
       internationalCode.length > 0 &&
@@ -110,10 +110,7 @@ const NewTextMessage = props => {
 
   if (props.isLoadingSpinnerVisible) return <FuseLoading />;
 
-  if (
-    props.httpRequestResponseDetails.status !== undefined &&
-    submitted !== props.httpRequestResponseDetails.status
-  ) {
+  if (props.httpRequestResponseDetails.status !== undefined && submitted !== props.httpRequestResponseDetails.status) {
     resetForm();
     setFormSubmitted(props.httpRequestResponseDetails.status);
   }
@@ -135,17 +132,13 @@ const NewTextMessage = props => {
               color="inherit"
             >
               <Icon className="text-20">{theme.direction === 'ltr' ? 'arrow_back' : 'arrow_forward'}</Icon>
-              <span className="mx-4">
-                {t('VIEW_ALL_MESSAGES')}
-              </span>
+              <span className="mx-4">{t('VIEW_ALL_MESSAGES')}</span>
             </Typography>
           </FuseAnimate>
 
           <div className="flex flex-col min-w-0 items-center sm:items-start">
             <FuseAnimate animation="transition.slideLeftIn" delay={50}>
-              <Typography className="text-16 sm:text-20 truncate">
-                {t('SEND_NEW_TEXT_MESSAGE')}
-              </Typography>
+              <Typography className="text-16 sm:text-20 truncate">{t('SEND_NEW_TEXT_MESSAGE')}</Typography>
             </FuseAnimate>
           </div>
         </div>
@@ -167,9 +160,7 @@ const NewTextMessage = props => {
             />
 
             <FormControl required variant="outlined">
-              <InputLabel htmlFor="sms-type-native-required">
-                {t('SELECT_DEVICE_FROM')}
-              </InputLabel>
+              <InputLabel htmlFor="sms-type-native-required">{t('SELECT_DEVICE_FROM')}</InputLabel>
               <Select
                 label={t('SELECT_DEVICE_FROM')}
                 native
@@ -181,16 +172,19 @@ const NewTextMessage = props => {
                   id: 'sms-type-native-required'
                 }}
               >
-                {mobileHubCollection.map(mobileHub=> {
-                  return(<option key={mobileHub.attributes.uuid} value={mobileHub.attributes.uuid}>{`${mobileHub.attributes.device_name} - ${mobileHub.attributes.device_number}`}</option>)
+                {mobileHubCollection.map(mobileHub => {
+                  return (
+                    <option
+                      key={mobileHub.attributes.uuid}
+                      value={mobileHub.attributes.uuid}
+                    >{`${mobileHub.attributes.device_name} - ${mobileHub.attributes.device_number}`}</option>
+                  );
                 })}
               </Select>
             </FormControl>
 
             <FormControl required variant="outlined">
-              <InputLabel htmlFor="sms-type-native-required">
-                {t('SMS_TYPE_LABEL')}
-              </InputLabel>
+              <InputLabel htmlFor="sms-type-native-required">{t('SMS_TYPE_LABEL')}</InputLabel>
               <Select
                 label={t('SMS_TYPE_LABEL')}
                 native
@@ -240,7 +234,8 @@ const NewTextMessage = props => {
 
             <ButtonSubmitWithLoaderSpinner
               buttonLabel={t('SEND_SMS_BUTTON_LABEL')}
-              disableCheckerFn={disableCheckerFn} />
+              disableCheckerFn={disableCheckerFn}
+            />
           </form>
         </div>
       }
@@ -268,4 +263,3 @@ const mapStateToProps = state => {
 };
 
 export default connect(mapStateToProps, mapDispatchToProps)(NewTextMessage);
-

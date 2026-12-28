@@ -15,9 +15,7 @@ const ErrorCodes = () => {
   return (
     <div className={classes.root}>
       <h1 className="py-16">Error Codes</h1>
-      <p>
-        How a failed request looks like
-      </p>
+      <p>How a failed request looks like</p>
       <Typography className="my-16" component="div">
         <ol>
           <li className="mb-16">

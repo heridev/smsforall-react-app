@@ -90,10 +90,7 @@ const HolaTu = props => {
 
   if (props.isLoadingSpinnerVisible) return <FuseLoading />;
 
-  if (
-    props.httpRequestResponseDetails.status !== undefined &&
-    submitted !== props.httpRequestResponseDetails.status
-  ) {
+  if (props.httpRequestResponseDetails.status !== undefined && submitted !== props.httpRequestResponseDetails.status) {
     resetForm();
     setFormSubmitted(props.httpRequestResponseDetails.status);
   }
@@ -115,17 +112,13 @@ const HolaTu = props => {
               color="inherit"
             >
               <Icon className="text-20">{theme.direction === 'ltr' ? 'arrow_back' : 'arrow_forward'}</Icon>
-              <span className="mx-4">
-                {t('REGISTER_AN_ACCOUNT')}
-              </span>
+              <span className="mx-4">{t('REGISTER_AN_ACCOUNT')}</span>
             </Typography>
           </FuseAnimate>
 
           <div className="flex flex-col min-w-0 items-center sm:items-start">
             <FuseAnimate animation="transition.slideLeftIn" delay={50}>
-              <Typography className="text-16 sm:text-20 truncate">
-                {t('SEND_NEW_TEXT_MESSAGE')}
-              </Typography>
+              <Typography className="text-16 sm:text-20 truncate">{t('SEND_NEW_TEXT_MESSAGE')}</Typography>
             </FuseAnimate>
           </div>
         </div>
@@ -179,7 +172,8 @@ const HolaTu = props => {
 
             <ButtonSubmitWithLoaderSpinner
               buttonLabel={t('SEND_SMS_BUTTON_LABEL')}
-              disableCheckerFn={disableCheckerFn} />
+              disableCheckerFn={disableCheckerFn}
+            />
           </form>
         </div>
       }
@@ -207,4 +201,3 @@ const mapStateToProps = state => {
 };
 
 export default connect(mapStateToProps, mapDispatchToProps)(HolaTu);
-
