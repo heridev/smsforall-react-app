@@ -47,15 +47,25 @@ const ConfirmPinNumberPage = props => {
         <FuseAnimate animation="transition.expandIn">
           <Card className="w-full max-w-384">
             <CardContent className="flex flex-col items-center justify-center p-32">
-              <img className="w-128 m-32" src="assets/images/logos/1x/smsparatodos.png" alt="logo smsparatodos" />
+              <img
+                className="w-256 m-10"
+                src="assets/images/logos/smsforall-horizontal@4x.png"
+                alt="logo smsforall.org"
+              />
 
               <Typography variant="h6" className="mt-16">
                 Confirmation code
               </Typography>
 
-              <Typography variant="p" className="mt-10 mb-20">
-                We sent an activation code to your email {props.userData.email}. If the email does not arrive in 5
-                minutes, check your spam folder, then write to us at hi@smsforall.org or use the{' '}
+              <Typography component="p" className="mt-16 w-full text-center">
+                We sent an activation code to your email:
+              </Typography>
+              <Typography component="p" className="mt-4 w-full text-center font-bold break-all">
+                {props.userData.email}
+              </Typography>
+              <Typography component="p" color="textSecondary" className="mt-16 mb-24 w-full text-center text-13">
+                If the email does not arrive in 5 minutes, check your spam folder, then write to us at hi@smsforall.org
+                or use the{' '}
                 <a
                   className="font-medium"
                   href="https://smsforall.org/about-sms-for-all/#contact-form"
