@@ -9,7 +9,6 @@ import Typography from '@material-ui/core/Typography';
 import clsx from 'clsx';
 import React from 'react';
 import { connect } from 'react-redux';
-import { Link } from 'react-router-dom';
 import { showLoadingSpinner } from 'app/store/actions/fuse/site.actions';
 import ButtonSubmitWithLoaderSpinner from 'app/common/ButtonSubmitWithLoaderSpinner';
 import { confirmPinNumber } from './confirmation_account.actions';
@@ -51,17 +50,21 @@ const ConfirmPinNumberPage = props => {
               <img className="w-128 m-32" src="assets/images/logos/1x/smsparatodos.png" alt="logo smsparatodos" />
 
               <Typography variant="h6" className="mt-16">
-                Confirmation token
+                Confirmation code
               </Typography>
 
               <Typography variant="p" className="mt-10 mb-20">
-                We sent an activation token to your phone {props.userData.find_international_number}, if you don't receive
-                that SMS with the token in more than 5 minutes, please reach out to us via email to hi@smsforall.or
-                or using the contact information at https://smsforall.org/about-sms-for-all/#contact-form
-                <Link className="font-medium" to="https://smsforall.org/about-sms-for-all/#contact-formm">
-                  {' '}
-                  https://smsforall.org/about-sms-for-all/#contact-formm
-                </Link>
+                We sent an activation code to your email {props.userData.email}. If the email does not arrive in 5
+                minutes, check your spam folder, then write to us at hi@smsforall.org or use the{' '}
+                <a
+                  className="font-medium"
+                  href="https://smsforall.org/about-sms-for-all/#contact-form"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  contact form
+                </a>
+                .
               </Typography>
 
               <form
@@ -72,7 +75,7 @@ const ConfirmPinNumberPage = props => {
               >
                 <TextField
                   className="mb-16"
-                  label="Ingresa el pin de 6 dígitos"
+                  label="Enter the 6-character code"
                   type="text"
                   name="user_pin_number"
                   value={form.user_pin_number}
@@ -82,7 +85,7 @@ const ConfirmPinNumberPage = props => {
                   fullWidth
                 />
 
-                <ButtonSubmitWithLoaderSpinner buttonLabel="Confirm token" disableCheckerFn={disableCheckerFn} />
+                <ButtonSubmitWithLoaderSpinner buttonLabel="Confirm code" disableCheckerFn={disableCheckerFn} />
               </form>
             </CardContent>
           </Card>
