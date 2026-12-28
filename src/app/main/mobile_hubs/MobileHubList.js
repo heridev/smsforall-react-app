@@ -10,8 +10,8 @@ import { useDispatch, useSelector, connect } from 'react-redux';
 import { Link } from 'react-router-dom';
 import { showLoadingSpinner } from 'app/store/actions/fuse/site.actions';
 import FuseLoading from '@fuse/core/FuseLoading';
-import { getSmsMobileHubCollection } from './mobile_hubs.actions';
 import { useTranslation } from 'react-i18next';
+import { getSmsMobileHubCollection } from './mobile_hubs.actions';
 
 const useStyles = makeStyles(theme => ({
   root: {
@@ -92,11 +92,8 @@ const MobileHubList = props => {
             ))}
             <div className="w-224 h-224 p-16">
               <Link
-                to={`/mobile-hubs/new`}
-                className={clsx(
-                  classes.board,
-                  'flex flex-col items-center justify-center w-full h-full rounded py-24'
-                )}
+                to="/mobile-hubs/new"
+                className={clsx(classes.board, 'flex flex-col items-center justify-center w-full h-full rounded py-24')}
                 role="button"
               >
                 <Icon className="text-56">add_circle</Icon>

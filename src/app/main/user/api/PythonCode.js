@@ -9,7 +9,10 @@ const PythonCode = () => {
 
   return (
     <div>
-      <p>In order to run this example you need to install the requests dependency, just in the case you haven't installed it yet</p>
+      <p>
+        In order to run this example you need to install the requests dependency, just in the case you haven't installed
+        it yet
+      </p>
       <FuseHighlight component="pre" className="language-bash my-16">
         {`
           pip install requests

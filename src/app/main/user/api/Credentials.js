@@ -72,7 +72,7 @@ const Credentials = () => {
           )}
           {selectedTab === 4 && (
             <div>
-              <NodejsCode/>
+              <NodejsCode />
             </div>
           )}
           {selectedTab === 5 && (

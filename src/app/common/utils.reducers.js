@@ -1,7 +1,4 @@
-import {
-  ADD_BACKEND_VALIDATION_ERRORS,
-  CLEAR_BACKEND_VALIDATION_ERRORS,
-} from './utils.actions';
+import { ADD_BACKEND_VALIDATION_ERRORS, CLEAR_BACKEND_VALIDATION_ERRORS } from './utils.actions';
 
 const initialState = {
   validationErrors: []

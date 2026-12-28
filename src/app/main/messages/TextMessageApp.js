@@ -9,7 +9,7 @@ import TextMessageSidebarHeader from './TextMessageSidebarHeader';
 import TextMessageList from './TextMessageList';
 import TextMessageListToolbar from './TextMessageListToolbar';
 
-const TextMessageApp = (props) => {
+const TextMessageApp = props => {
   const { kindOfNotification } = props;
 
   const pageLayout = useRef(null);
@@ -26,13 +26,15 @@ const TextMessageApp = (props) => {
       }}
       header={<TextMessageHeader pageLayout={pageLayout} />}
       contentToolbar={routeParams.mailId ? <TextMessageToolbar /> : <TextMessageListToolbar />}
-      content={routeParams.mailId ? <TextMessageDetails /> : <TextMessageList kindOfNotification={kindOfNotification}/>}
+      content={
+        routeParams.mailId ? <TextMessageDetails /> : <TextMessageList kindOfNotification={kindOfNotification} />
+      }
       leftSidebarHeader={<TextMessageSidebarHeader />}
       leftSidebarContent={<TextMessageSidebarContent />}
       ref={pageLayout}
       innerScroll
     />
   );
-}
+};
 
 export default TextMessageApp;

@@ -3,7 +3,8 @@ const locale = {
   LIST_ALL_MY_DEVICES: 'Listar todos mis dispositivos',
   ADD_NEW_HUB_DEVICE: 'Dar de alta nuevo dispositivo',
   ARE_YOU_SURE_TO_DESTROY: 'Estás seguro de que deseas eliminar este dispositivo?',
-  WARNING_ABOUT_DESTROY: 'Al aceptar la eliminación de este dispositivo, aceptas que cualquier petición asociada a dicho \n dispositivo será eliminada de nuestro aplicación. \n Note: En caso de estar completamente seguro favor de confirmar en las siguientes opciones.',
+  WARNING_ABOUT_DESTROY:
+    'Al aceptar la eliminación de este dispositivo, aceptas que cualquier petición asociada a dicho \n dispositivo será eliminada de nuestro aplicación. \n Note: En caso de estar completamente seguro favor de confirmar en las siguientes opciones.',
   CANCEL_BUTTON_DESTROY: 'Cancelar',
   CONTINUE_BUTTON_DESTROY: 'Continuar',
   NAME_OF_DEVICE: 'Nombre del dispositivo',

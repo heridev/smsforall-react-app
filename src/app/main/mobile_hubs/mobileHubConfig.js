@@ -1,8 +1,8 @@
 import { authRoles } from 'app/auth';
+import i18next from 'i18next';
 import MobileHubNew from './MobileHubNew';
 import MobileHubDetails from './MobileHubDetails';
 import MobileHubList from './MobileHubList';
-import i18next from 'i18next';
 import en from './i18n/en';
 import es from './i18n/es';
 

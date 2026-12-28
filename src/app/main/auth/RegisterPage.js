@@ -55,11 +55,11 @@ const RegisterPage = props => {
   const acceptTermsAndConditionsLabel = () => {
     return (
       <span>
-        I have read the {' '}
+        I have read the{' '}
         <a target="_blank" rel="noopener noreferrer" href="https://smsparatodos.com/terminos-y-condiciones-de-uso">
-          terms and conditions (Spanish) {' '}
+          terms and conditions (Spanish){' '}
         </a>
-        and {' '}
+        and{' '}
         <a target="_blank" rel="noopener noreferrer" href="https://smsparatodos.com/politicas-de-privacidad-de-datos">
           Privacy policies (Spanish)
         </a>
@@ -93,7 +93,11 @@ const RegisterPage = props => {
         <FuseAnimate animation="transition.expandIn">
           <Card className="w-full max-w-384">
             <CardContent className="flex flex-col items-center justify-center p-32">
-              <img className="w-256 m-10" src="assets/images/logos/smsforall-horizontal@4x.png" alt="logo smsforall.org" />
+              <img
+                className="w-256 m-10"
+                src="assets/images/logos/smsforall-horizontal@4x.png"
+                alt="logo smsforall.org"
+              />
 
               <Typography variant="h6" className="mt-16 mb-32">
                 Register a new account

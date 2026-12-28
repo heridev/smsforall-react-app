@@ -14,7 +14,8 @@ const Overview = () => {
     <div className={classes.root}>
       <h1 className="py-16">Overview</h1>
       <p>
-        <b>The smsparatodos.com API</b> allows you to manage your text messages(SMS) using any programming languages and we include a few examples for:
+        <b>The smsparatodos.com API</b> allows you to manage your text messages(SMS) using any programming languages and
+        we include a few examples for:
       </p>
       <br />
       <ul className="list-disc pl-20">
@@ -29,9 +30,7 @@ const Overview = () => {
       </ul>
       <br />
       <blockquote>
-        <p>
-					But the options are endlesss.
-        </p>
+        <p>But the options are endlesss.</p>
       </blockquote>
     </div>
   );

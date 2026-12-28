@@ -1,7 +1,4 @@
-import {
-  SET_MOBILE_HUB_DATA,
-  SET_MOBILE_HUB_COLLECTION
-} from './mobile_hubs.actions';
+import { SET_MOBILE_HUB_DATA, SET_MOBILE_HUB_COLLECTION } from './mobile_hubs.actions';
 
 const initialState = {
   validationErrors: [],

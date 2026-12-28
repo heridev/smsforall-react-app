@@ -7,23 +7,11 @@ function useForm(initialState, onSubmit) {
   const handleChange = useCallback(event => {
     event.persist();
     const eventValue = event.target.type === 'checkbox' ? event.target.checked : event.target.value;
-    setForm(_form =>
-      _.setIn(
-        { ..._form },
-        event.target.name,
-        eventValue
-      )
-    );
+    setForm(_form => _.setIn({ ..._form }, event.target.name, eventValue));
   }, []);
 
   const handleChangeAutocomplete = useCallback((nameField, value) => {
-    setForm(_form =>
-      _.setIn(
-        { ..._form },
-        nameField,
-        value
-      )
-    );
+    setForm(_form => _.setIn({ ..._form }, nameField, value));
   }, []);
 
   const resetForm = useCallback(() => {

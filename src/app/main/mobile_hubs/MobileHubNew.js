@@ -10,10 +10,10 @@ import { Link } from 'react-router-dom';
 import { showLoadingSpinner } from 'app/store/actions/fuse/site.actions';
 import ButtonSubmitWithLoaderSpinner from 'app/common/ButtonSubmitWithLoaderSpinner';
 import CountryAutocompleteSelect from 'app/common/CountryAutocompleteSelect';
-import { createSmsMobileHub } from './mobile_hubs.actions';
 import { makeStyles, useTheme } from '@material-ui/core/styles';
 import { hasValidationErrors, showValidationErrorMessage } from 'app/common/UtilsCollection';
 import { useTranslation } from 'react-i18next';
+import { createSmsMobileHub } from './mobile_hubs.actions';
 
 const useStyles = makeStyles(theme => ({
   layoutRoot: {
@@ -100,9 +100,7 @@ const MobileHubNew = props => {
 
           <div className="flex flex-col min-w-0 items-center sm:items-start">
             <FuseAnimate animation="transition.slideLeftIn" delay={50}>
-              <Typography className="text-16 sm:text-20 truncate">
-                {t('ADD_NEW_HUB_DEVICE')}
-              </Typography>
+              <Typography className="text-16 sm:text-20 truncate">{t('ADD_NEW_HUB_DEVICE')}</Typography>
             </FuseAnimate>
           </div>
         </div>
@@ -160,7 +158,8 @@ const MobileHubNew = props => {
 
             <ButtonSubmitWithLoaderSpinner
               buttonLabel={t('CREATE_DEVICE_BUTTON_FORM')}
-              disableCheckerFn={disableCheckerFn} />
+              disableCheckerFn={disableCheckerFn}
+            />
           </form>
         </div>
       }

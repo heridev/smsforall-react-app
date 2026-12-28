@@ -114,7 +114,7 @@ const navigationConfig = [
             translate: 'API_FAILED_REQUESTS',
             type: 'item',
             url: '/user/api/failed_requests'
-          },
+          }
         ]
       }
     ]

@@ -1,5 +1,5 @@
-import ConfirmPinNumberPage from './ConfirmPinNumberPage';
 import { authRoles } from 'app/auth';
+import ConfirmPinNumberPage from './ConfirmPinNumberPage';
 
 const ConfirmPinNumberPageConfig = {
   settings: {

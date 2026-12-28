@@ -45,15 +45,15 @@ const useStyles = makeStyles(theme => ({
   }
 }));
 
-
 const RenderProcessedBy = props => {
   const processedBy = props.textMessageAttrs.processed_by_sms_mobile_hub;
-  const processedByText = props.processedByText;
+  const { processedByText } = props;
   if (!(processedBy && processedBy.data)) return null;
 
   return (
     <Typography>
-      <b>{processedByText}: </b>{processedBy.data.attributes.device_name}
+      <b>{processedByText}: </b>
+      {processedBy.data.attributes.device_name}
     </Typography>
   );
 };
@@ -102,15 +102,15 @@ const TextMessageListItem = props => {
 
         <div className="flex items-center justify-between px-16 pb-8">
           <div className="flex items-center">
-            <Typography><b>{t('SMS_CONTENT')}: </b> {textMessageAttrs.sms_content}</Typography>
+            <Typography>
+              <b>{t('SMS_CONTENT')}: </b> {textMessageAttrs.sms_content}
+            </Typography>
           </div>
         </div>
 
         <div className="flex px-16 justify-between">
           <div className="flex">
-            <RenderProcessedBy
-              processedByText={t('PROCESSED_BY_HUB')}
-              textMessageAttrs={textMessageAttrs} />
+            <RenderProcessedBy processedByText={t('PROCESSED_BY_HUB')} textMessageAttrs={textMessageAttrs} />
           </div>
 
           <div className="flex px-12">

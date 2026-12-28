@@ -36,11 +36,7 @@ const setupInterceptors = (axiosInstance, hideLoaderSpinner = true) => {
   );
 };
 
-export const AxiosPostRequest = (
-  endpointUrl,
-  dataParams,
-  hideLoaderSpinner = true
-) => {
+export const AxiosPostRequest = (endpointUrl, dataParams, hideLoaderSpinner = true) => {
   const authorizationClient = window.localStorage.getItem('authorizationClient');
   const authorizationToken = window.localStorage.getItem('authorizationToken');
 
@@ -54,12 +50,7 @@ export const AxiosPostRequest = (
   return axiosInstance.post(apiUrl(endpointUrl), dataParams);
 };
 
-
-export const AxiosGetRequest = (
-  endpointUrl,
-  dataParams,
-  hideLoaderSpinner = true
-) => {
+export const AxiosGetRequest = (endpointUrl, dataParams, hideLoaderSpinner = true) => {
   const authorizationClient = window.localStorage.getItem('authorizationClient');
   const authorizationToken = window.localStorage.getItem('authorizationToken');
 
@@ -74,11 +65,7 @@ export const AxiosGetRequest = (
   return axiosInstance.get(endpointUrl, { params: dataParams });
 };
 
-export const AxiosDeleteRequest = (
-  endpointUrl,
-  dataParams,
-  hideLoaderSpinner = true
-) => {
+export const AxiosDeleteRequest = (endpointUrl, dataParams, hideLoaderSpinner = true) => {
   const authorizationClient = window.localStorage.getItem('authorizationClient');
   const authorizationToken = window.localStorage.getItem('authorizationToken');
 

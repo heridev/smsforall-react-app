@@ -16,7 +16,7 @@ i18next.addResourceBundle('es', 'userSettingAppTranslations', es);
 const userRoutesConfig = {
   settings: {
     layout: {},
-    customScrollbars: false,
+    customScrollbars: false
   },
   auth: authRoles.customer,
   routes: [

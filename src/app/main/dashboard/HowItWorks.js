@@ -84,9 +84,7 @@ const Course = props => {
                 <div className="flex justify-center pb-64 sm:p-2 sm:pb-2 md:p-2 md:pb-50" key={2}>
                   <Paper className="w-full max-w-lg rounded-8 p-16 md:p-24" elevation={1}>
                     <h1>Register a new device</h1>
-                    <p>
-                      that has a valid plan to send SMS messages
-                    </p>
+                    <p>that has a valid plan to send SMS messages</p>
                     <img className="w-256 m-32" src="assets/images/pages/register-new-device.jpg" alt="registro" />
                   </Paper>
                 </div>
@@ -94,9 +92,14 @@ const Course = props => {
                 <div className="flex justify-center pb-64 sm:p-2 sm:pb-2 md:p-2 md:pb-50" key={3}>
                   <Paper className="w-full max-w-lg rounded-8 p-16 md:p-24" elevation={1}>
                     <h1>Download our APK </h1>
-                    <p>You can test the functionality initially by installing the current APK that uses the https://api.smsforall.org API internally</p>
+                    <p>
+                      You can test the functionality initially by installing the current APK that uses the
+                      https://api.smsforall.org API internally
+                    </p>
                     <p>Or you can download the source code and build your own version!</p>
-                    <Link to={{ pathname: 'https://smsforall.org/download/' }} target="_blank">https://smsforall.org/download/</Link>
+                    <Link to={{ pathname: 'https://smsforall.org/download/' }} target="_blank">
+                      https://smsforall.org/download/
+                    </Link>
                   </Paper>
                 </div>
 
@@ -120,8 +123,8 @@ const Course = props => {
                   <Paper className="w-full max-w-lg rounded-8 p-16 md:p-24" elevation={1}>
                     <h1>Device's status</h1>
                     <p>
-                      If everything went well, you should be able to send SMS message through our API(https://api.smsforall.org)
-                      or using our panel at https://app.smsforall.org
+                      If everything went well, you should be able to send SMS message through our
+                      API(https://api.smsforall.org) or using our panel at https://app.smsforall.org
                     </p>
                     <img className="w-256 m-32" src="assets/images/pages/estado-dispositivo.jpg" alt="registro" />
                   </Paper>
@@ -129,14 +132,20 @@ const Course = props => {
 
                 <div className="flex justify-center pb-64 sm:p-2 sm:pb-2 md:p-2 md:pb-50" key={7}>
                   <Paper className="w-full max-w-lg rounded-8 p-16 md:p-24" elevation={1}>
-                    <h1>Integrate {' '}
-                      <Link to={{ pathname: 'https://api.smsforall.org' }} target="_blank">https://api.smsforall.org</Link>
-                      {' '}
-                      in your custom application</h1>
-                    <p>CRM, CMS, etc, o use our panel at {' '}
-                      <Link to={{ pathname: 'https://app.smsforall.org' }} target="_blank">https://app.smsforall.org</Link>
-                      {' '}
-                      to send messages and manage them</p>
+                    <h1>
+                      Integrate{' '}
+                      <Link to={{ pathname: 'https://api.smsforall.org' }} target="_blank">
+                        https://api.smsforall.org
+                      </Link>{' '}
+                      in your custom application
+                    </h1>
+                    <p>
+                      CRM, CMS, etc, o use our panel at{' '}
+                      <Link to={{ pathname: 'https://app.smsforall.org' }} target="_blank">
+                        https://app.smsforall.org
+                      </Link>{' '}
+                      to send messages and manage them
+                    </p>
                   </Paper>
                 </div>
 
@@ -144,8 +153,8 @@ const Course = props => {
                   <Paper className="w-full max-w-lg rounded-8 p-16 md:p-24" elevation={1}>
                     <h1>Begin sending unlimited SMS messages</h1>
                     <p>
-                      Starting now, you would be able to send transactional SMS and all you need to do is to keep
-                      your device connected to internet, with a valid SMS plan and active(avoid the suspense mode).
+                      Starting now, you would be able to send transactional SMS and all you need to do is to keep your
+                      device connected to internet, with a valid SMS plan and active(avoid the suspense mode).
                     </p>
                   </Paper>
                 </div>
@@ -188,7 +197,9 @@ const Course = props => {
           </Step>
 
           <Step key={3} onClick={() => handleChangeActiveStep(3)}>
-            <StepLabel classes={{ root: classes.stepLabel }}>Download our Android application or build your own</StepLabel>
+            <StepLabel classes={{ root: classes.stepLabel }}>
+              Download our Android application or build your own
+            </StepLabel>
           </Step>
 
           <Step key={4} onClick={() => handleChangeActiveStep(4)}>
@@ -204,7 +215,9 @@ const Course = props => {
           </Step>
 
           <Step key={7} onClick={() => handleChangeActiveStep(7)}>
-            <StepLabel classes={{ root: classes.stepLabel }}>How to integrate the https://api.smsforall.org API in your application</StepLabel>
+            <StepLabel classes={{ root: classes.stepLabel }}>
+              How to integrate the https://api.smsforall.org API in your application
+            </StepLabel>
           </Step>
 
           <Step key={8} onClick={() => handleChangeActiveStep(8)}>

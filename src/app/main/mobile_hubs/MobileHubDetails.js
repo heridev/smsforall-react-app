@@ -15,8 +15,8 @@ import DialogContent from '@material-ui/core/DialogContent';
 import DialogContentText from '@material-ui/core/DialogContentText';
 import DialogTitle from '@material-ui/core/DialogTitle';
 import DialogActions from '@material-ui/core/DialogActions';
-import { getSmsMobileHubDetails, destroySmsMobileHub } from './mobile_hubs.actions';
 import { useTranslation } from 'react-i18next';
+import { getSmsMobileHubDetails, destroySmsMobileHub } from './mobile_hubs.actions';
 
 const useStyles = makeStyles({
   dividerStyle: {
@@ -50,7 +50,7 @@ const MobileHubDetails = props => {
   const routeParams = useParams();
   let mobileHubUuid = t('DEVICE_NEEDS_ACTIVATION');
 
-  if(mobileHubDetails && mobileHubDetails.status === 'activated') {
+  if (mobileHubDetails && mobileHubDetails.status === 'activated') {
     mobileHubUuid = mobileHubDetails && mobileHubDetails.uuid;
   }
 
@@ -77,13 +77,9 @@ const MobileHubDetails = props => {
 
   const renderShowModalDialog = () => (
     <Dialog fullScreen={false} open={open} onClose={handleClose} aria-labelledby="responsive-dialog-title">
-      <DialogTitle id="responsive-dialog-title">
-        {t('ARE_YOU_SURE_TO_DESTROY')}
-      </DialogTitle>
+      <DialogTitle id="responsive-dialog-title">{t('ARE_YOU_SURE_TO_DESTROY')}</DialogTitle>
       <DialogContent>
-        <DialogContentText>
-          {t('WARNING_ABOUT_DESTROY')}
-        </DialogContentText>
+        <DialogContentText>{t('WARNING_ABOUT_DESTROY')}</DialogContentText>
       </DialogContent>
       <DialogActions>
         <Button autoFocus onClick={handleClose} color="primary">
@@ -137,31 +133,26 @@ const MobileHubDetails = props => {
       }
       content={
         <div className="p-24">
-          <h4>
-            {t('ACTIVATION_PIN_NUMBER')}
-          </h4>
+          <h4>{t('ACTIVATION_PIN_NUMBER')}</h4>
           <h4 className={classes.activationPin}>
             <strong>{mobileHubDetails && mobileHubDetails.temporal_password}</strong>
           </h4>
           <Divider className={classes.dividerStyle} />
           <h4>
-            {t('UNIQUE_DEVICE_IDENTIFIER')}: {' '}
-            <strong>{mobileHubUuid}</strong>
+            {t('UNIQUE_DEVICE_IDENTIFIER')}: <strong>{mobileHubUuid}</strong>
           </h4>
           <Divider className={classes.dividerStyle} />
           <h4>
-            {t('SMS_HUB_PHONE_NUMBER')}: {' '}
-            <strong>{mobileHubDetails && mobileHubDetails.device_number}</strong>
+            {t('SMS_HUB_PHONE_NUMBER')}: <strong>{mobileHubDetails && mobileHubDetails.device_number}</strong>
           </h4>
           <Divider className={classes.dividerStyle} />
           <h4>
-            {t('INTERNATIONAL_CODE')}: {' '}
+            {t('INTERNATIONAL_CODE')}:{' '}
             <strong>+{mobileHubDetails && mobileHubDetails.country_international_code}</strong>
           </h4>
           <Divider className={classes.dividerStyle} />
           <h4>
-            {t('STATUS_DEVICE_HUB')}: {' '}
-            <strong>{mobileHubDetails && mobileHubDetails.friendly_status_name}</strong>
+            {t('STATUS_DEVICE_HUB')}: <strong>{mobileHubDetails && mobileHubDetails.friendly_status_name}</strong>
           </h4>
           <Divider className={classes.dividerStyle} />
         </div>

@@ -3,7 +3,7 @@ import Icon from '@material-ui/core/Icon';
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 
-const TextMessageSidebarHeader = (props) => {
+const TextMessageSidebarHeader = props => {
   const { t } = useTranslation('textMessagesAppTranslations');
 
   return (
@@ -18,6 +18,6 @@ const TextMessageSidebarHeader = (props) => {
       </div>
     </div>
   );
-}
+};
 
 export default TextMessageSidebarHeader;

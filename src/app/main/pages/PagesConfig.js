@@ -1,7 +1,7 @@
 import HolaTu from './HolaTu';
 
 const PagesConfig = {
-    settings: {
+  settings: {
     layout: {
       config: {
         navbar: {

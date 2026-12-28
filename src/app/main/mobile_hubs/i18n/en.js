@@ -5,7 +5,8 @@ const locale = {
   ARE_YOU_SURE_TO_DESTROY: 'Are you sure you want to destroy this device?',
   CANCEL_BUTTON_DESTROY: 'Cancel',
   CONTINUE_BUTTON_DESTROY: 'Continue',
-  WARNING_ABOUT_DESTROY: 'After accepting the deletion of this device, you accept that any future request associated to this device will be discarded. \n If you are 100% sure to destroy it, please click on the continue button',
+  WARNING_ABOUT_DESTROY:
+    'After accepting the deletion of this device, you accept that any future request associated to this device will be discarded. \n If you are 100% sure to destroy it, please click on the continue button',
   NAME_OF_DEVICE: 'Name of device',
   DESTROY_BUTTON_LABEL: 'Destroy',
   ACTIVATION_PIN_NUMBER: 'Activation pin for Android application',

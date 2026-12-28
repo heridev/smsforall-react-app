@@ -22,13 +22,13 @@ const useStyles = makeStyles(theme => ({
   },
   wrapper: {
     margin: theme.spacing(1),
-    position: 'relative',
+    position: 'relative'
   },
   buttonProgress: {
     position: 'absolute',
     top: '40%',
     left: '35%'
-  },
+  }
 }));
 
 const LoginPage = props => {
@@ -62,7 +62,11 @@ const LoginPage = props => {
         <FuseAnimate animation="transition.expandIn">
           <Card className="w-full max-w-384">
             <CardContent className="flex flex-col items-center justify-center p-32">
-              <img className="w-256 m-20" src="assets/images/logos/smsforall-horizontal@4x.png" alt="logo smsparatodos" />
+              <img
+                className="w-256 m-20"
+                src="assets/images/logos/smsforall-horizontal@4x.png"
+                alt="logo smsparatodos"
+              />
 
               <Typography variant="h6" className="mt-16 mb-32">
                 Log in
@@ -101,7 +105,6 @@ const LoginPage = props => {
                 </div>
 
                 <ButtonSubmitWithLoaderSpinner disableCheckerFn={disableCheckerFn} />
-
               </form>
 
               <div className="my-24 flex items-center justify-center">
